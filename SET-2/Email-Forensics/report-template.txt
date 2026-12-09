@@ -1,0 +1,37 @@
+EMAIL FORENSICS REPORT
+
+Evidence reference: [case/evidence ID]
+Analysis date/time: [date/time]
+Tools: Gmail Show original; MXToolbox or Message Header Analyzer; AbuseIPDB / MXToolbox blacklist
+
+1. HEADER FIELDS
+From:
+To:
+Date:
+Subject:
+Message-ID:
+
+2. AUTHENTICATION
+SPF: [PASS / FAIL / OTHER]
+DKIM: [PASS / FAIL / OTHER]
+DMARC: [PASS / FAIL / OTHER]
+
+3. ROUTING
+Number of Received: entries:
+Sender IP:
+Hostname:
+
+4. IP REPUTATION
+Service checked:
+Result:
+Observation:
+
+5. OBSERVATION
+[Summarise actual header analysis, authentication and IP reputation results.]
+
+6. CONCLUSION
+[State whether message appears authenticated, suspicious or potentially spoofed. Explain evidence and uncertainty; do not conclude spoofing from one failed/unavailable check alone.]
+
+Evidence screenshot: Email_Header_Evidence.png
+
+PRIVACY: Redact personal email addresses, message content, tokens and other private information before sharing.
